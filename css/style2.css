@@ -1,0 +1,34 @@
+header{
+    display: flex;
+    justify-content: space-between;
+}
+.container{
+    display: flex;
+    flex-flow: wrap-reverse;
+    flex-direction: row-reverse;
+    justify-content: left;
+    align-items: stretch;
+}
+.subcontainer{
+    margin: 1rem;
+    height: 150px;
+    width: 20%;
+    overflow: auto;
+}
+.img{
+    margin: 1rem;
+    display: flex;
+}
+h1{
+    font-size: 3.815rem;
+    font-size: clamp(3.815rem, 2.4370202020202014rem + 3.626262626262627vw, 5.61rem);
+}
+h2{
+    font-size: 3.052rem;
+    font-size: clamp(3.052rem, 2.1637979797979803rem + 2.3373737373737367vw, 4.209rem);
+}
+h3{
+   font-size: 2.441rem;
+    font-size: clamp(2.441rem, 1.891343434343434rem + 1.446464646464647vw, 3.157rem); 
+}
+
