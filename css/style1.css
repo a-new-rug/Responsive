@@ -1,0 +1,14 @@
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: blue;
+}
+@media (min-width: 1rem) and (max-width: 36rem){
+    html, body{background-color: yellow;}
+}
+@media (min-width: 36rem) and (max-width: 75rem){
+    html, body{background-color: purple;}
+}
+@media (min-width: 75rem) and (max-width: 87.5rem){
+    html, body{background-color: white;}
+}
